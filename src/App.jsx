@@ -86,7 +86,7 @@ function App() {
     setShowParticles(true);
 
     try {
-      const phoneNumber = "919XXXXXXXXX"; // Replace with your WhatsApp number
+      const phoneNumber = "9353849674"; // Replace with your WhatsApp number
       const message = `Hi! I have a query.\n\nName: ${formData.name}\nEmail: ${formData.email}\nMobile: ${formData.mobile}\n\nMessage:\n${formData.query}`;
       const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
